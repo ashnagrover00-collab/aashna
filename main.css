@@ -1,0 +1,16 @@
+#js {
+  font-weight: 900;
+}
+#css {
+  font-size: 150%;
+}
+.exercise{
+  background-color: lightcoral;
+  color: white
+}
+
+.study{
+  background-color:blue;
+}
+
+/* apply the css here */
